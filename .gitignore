@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+curtain.db
+node_modules/
+package-lock.json
+ip.txt
+ip_utf8.txt
+.env
